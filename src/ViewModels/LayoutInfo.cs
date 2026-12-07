@@ -53,6 +53,18 @@ namespace SourceGit.ViewModels
             set => SetProperty(ref _isSidebarCollapsedInLocalChanges, value);
         }
 
+        public bool IsPanelWorkspaceEnabled
+        {
+            get => _isPanelWorkspaceEnabled;
+            set => SetProperty(ref _isPanelWorkspaceEnabled, value);
+        }
+
+        public Models.PanelLayoutNode PanelWorkspaceRoot
+        {
+            get => _panelWorkspaceRoot;
+            set => SetProperty(ref _panelWorkspaceRoot, value);
+        }
+
         public GridLength WorkingCopyLeftWidth
         {
             get => _workingCopyLeftWidth;
@@ -89,5 +101,7 @@ namespace SourceGit.ViewModels
         private GridLength _commitDetailFilesLeftWidth = new GridLength(256, GridUnitType.Pixel);
         private DataGridLength _buildStatusColumnWidth = new DataGridLength(70, DataGridLengthUnitType.Pixel, 70, 200);
         private bool _isSidebarCollapsedInLocalChanges = false;
+        private bool _isPanelWorkspaceEnabled = false;
+        private Models.PanelLayoutNode _panelWorkspaceRoot = null;
     }
 }

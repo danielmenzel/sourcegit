@@ -668,6 +668,31 @@
   <x:String x:Key="Text.PageTabBar.Tab.MoveToWorkspace" xml:space="preserve">Move to Workspace</x:String>
   <x:String x:Key="Text.PageTabBar.Tab.Refresh" xml:space="preserve">Refresh</x:String>
   <x:String x:Key="Text.PageTabBar.Welcome.Title" xml:space="preserve">Repositories</x:String>
+  <x:String x:Key="Text.Panel.Add" xml:space="preserve">Add panel</x:String>
+  <x:String x:Key="Text.Panel.AllShown" xml:space="preserve">All panels are shown</x:String>
+  <x:String x:Key="Text.Panel.Branches" xml:space="preserve">BRANCHES</x:String>
+  <x:String x:Key="Text.Panel.Changes" xml:space="preserve">CHANGES</x:String>
+  <x:String x:Key="Text.Panel.CommitDetails" xml:space="preserve">COMMIT</x:String>
+  <x:String x:Key="Text.Panel.CommitMessage" xml:space="preserve">COMMIT MESSAGE</x:String>
+  <x:String x:Key="Text.Panel.Commits" xml:space="preserve">COMMITS</x:String>
+  <x:String x:Key="Text.Panel.Diff" xml:space="preserve">DIFF</x:String>
+  <x:String x:Key="Text.Panel.Enable" xml:space="preserve">Panel workspace</x:String>
+  <x:String x:Key="Text.Panel.Hide" xml:space="preserve">Hide panel</x:String>
+  <x:String x:Key="Text.Panel.Layout" xml:space="preserve">LAYOUT</x:String>
+  <x:String x:Key="Text.Panel.Move" xml:space="preserve">Move panel</x:String>
+  <x:String x:Key="Text.Panel.MoveAbove" xml:space="preserve">Above</x:String>
+  <x:String x:Key="Text.Panel.MoveBelow" xml:space="preserve">Below</x:String>
+  <x:String x:Key="Text.Panel.MoveLeft" xml:space="preserve">Left of</x:String>
+  <x:String x:Key="Text.Panel.MoveRight" xml:space="preserve">Right of</x:String>
+  <x:String x:Key="Text.Panel.Preset.Classic" xml:space="preserve">Classic</x:String>
+  <x:String x:Key="Text.Panel.Preset.Lazygit" xml:space="preserve">Lazygit: left stack</x:String>
+  <x:String x:Key="Text.Panel.Preset.ThreeColumns" xml:space="preserve">Three columns</x:String>
+  <x:String x:Key="Text.Panel.Presets" xml:space="preserve">Presets</x:String>
+  <x:String x:Key="Text.Panel.Reset" xml:space="preserve">Reset layout</x:String>
+  <x:String x:Key="Text.Panel.StashDiff" xml:space="preserve">STASH</x:String>
+  <x:String x:Key="Text.Panel.Stashes" xml:space="preserve">STASHES</x:String>
+  <x:String x:Key="Text.Panel.Swap" xml:space="preserve">Swap with</x:String>
+  <x:String x:Key="Text.Panel.UseClassic" xml:space="preserve">Classic view</x:String>
   <x:String x:Key="Text.Paste" xml:space="preserve">Paste</x:String>
   <x:String x:Key="Text.Period.DaysAgo" xml:space="preserve">{0} days ago</x:String>
   <x:String x:Key="Text.Period.HourAgo" xml:space="preserve">1 hour ago</x:String>

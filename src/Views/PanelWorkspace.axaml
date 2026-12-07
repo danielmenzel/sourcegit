@@ -1,0 +1,71 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:SourceGit.ViewModels"
+             xmlns:v="using:SourceGit.Views"
+             mc:Ignorable="d" d:DesignWidth="1200" d:DesignHeight="700"
+             x:Class="SourceGit.Views.PanelWorkspace"
+             x:DataType="vm:Repository"
+             x:Name="ThisControl">
+  <Grid RowDefinitions="30,*">
+    <!-- Workspace Toolbar -->
+    <Border Grid.Row="0"
+            Background="{DynamicResource Brush.ToolBar}"
+            BorderThickness="0,0,0,1"
+            BorderBrush="{DynamicResource Brush.Border0}">
+      <Grid Margin="8,0" ColumnDefinitions="Auto,Auto,Auto,Auto,*,Auto">
+        <Path Grid.Column="0"
+              Width="14" Height="14"
+              VerticalAlignment="Center"
+              Data="{StaticResource Icons.Tabs}"
+              Fill="{DynamicResource Brush.FG2}"/>
+
+        <TextBlock Grid.Column="1"
+                   Margin="8,0,0,0"
+                   VerticalAlignment="Center"
+                   FontSize="11"
+                   FontWeight="Bold"
+                   Foreground="{DynamicResource Brush.FG2}"
+                   Text="{DynamicResource Text.Panel.Layout}"/>
+
+        <Button Grid.Column="2"
+                Classes="flat"
+                Height="24"
+                Margin="16,0,0,0"
+                Padding="8,0"
+                Click="OnOpenPresetMenu">
+          <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+            <TextBlock FontSize="12" Text="{DynamicResource Text.Panel.Presets}"/>
+            <Path Width="10" Height="10" Margin="4,0,0,0" Data="{StaticResource Icons.Down}" Fill="{DynamicResource Brush.FG1}"/>
+          </StackPanel>
+        </Button>
+
+        <Button Grid.Column="3"
+                Classes="flat"
+                Height="24"
+                Margin="4,0,0,0"
+                Padding="8,0"
+                Click="OnOpenAddPanelMenu">
+          <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+            <TextBlock FontSize="12" Text="{DynamicResource Text.Panel.Add}"/>
+            <Path Width="10" Height="10" Margin="4,0,0,0" Data="{StaticResource Icons.Down}" Fill="{DynamicResource Brush.FG1}"/>
+          </StackPanel>
+        </Button>
+
+        <Button Grid.Column="5"
+                Classes="flat"
+                Height="24"
+                Padding="8,0"
+                Click="OnUseClassicLayout"
+                Content="{DynamicResource Text.Panel.UseClassic}"/>
+      </Grid>
+    </Border>
+
+    <!-- Panels -->
+    <Grid Grid.Row="1" ClipToBounds="True">
+      <Grid x:Name="RootHost"/>
+      <Canvas x:Name="Overlay" IsHitTestVisible="False"/>
+    </Grid>
+  </Grid>
+</UserControl>

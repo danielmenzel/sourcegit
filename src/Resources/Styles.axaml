@@ -6,6 +6,10 @@
         xmlns:ae="using:AvaloniaEdit"
         xmlns:aee="using:AvaloniaEdit.Editing"
         xmlns:aes="using:AvaloniaEdit.Search">
+
+  <Style Selector="GridSplitter.panel_splitter">
+    <Setter Property="BorderBrush" Value="{DynamicResource Brush.Border0}"/>
+  </Style>
   <Design.PreviewWith>
     <StackPanel Orientation="Vertical">
     </StackPanel>

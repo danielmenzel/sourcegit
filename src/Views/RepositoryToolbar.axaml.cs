@@ -526,8 +526,8 @@ namespace SourceGit.Views
         {
             if (DataContext is ViewModels.Repository { CurrentBranch: { } head } repo)
             {
-                var repoView = TopLevel.GetTopLevel(this)?.FindDescendantOfType<Repository>();
-                repoView?.LocalBranchTree?.Select(head);
+                var branchesPanel = TopLevel.GetTopLevel(this)?.FindDescendantOfType<BranchesPanel>();
+                branchesPanel?.SelectBranch(head);
 
                 repo.NavigateToCommit(head.Head);
                 e.Handled = true;

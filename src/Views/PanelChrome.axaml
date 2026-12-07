@@ -1,0 +1,48 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:v="using:SourceGit.Views"
+             mc:Ignorable="d" d:DesignWidth="400" d:DesignHeight="300"
+             x:Class="SourceGit.Views.PanelChrome"
+             x:DataType="v:PanelChrome"
+             x:Name="ThisControl">
+  <Border Margin="1"
+          Background="{DynamicResource Brush.Window}"
+          BorderThickness="1"
+          BorderBrush="{DynamicResource Brush.Border0}"
+          CornerRadius="4"
+          ClipToBounds="True">
+    <Grid RowDefinitions="26,*">
+      <Border x:Name="HeaderBorder"
+              Grid.Row="0"
+              Background="{DynamicResource Brush.ToolBar}"
+              BorderThickness="0,0,0,1"
+              BorderBrush="{DynamicResource Brush.Border0}"
+              Cursor="Hand">
+        <Grid ColumnDefinitions="*,Auto">
+          <TextBlock Margin="8,0"
+                     VerticalAlignment="Center"
+                     FontSize="11"
+                     FontWeight="Bold"
+                     Foreground="{DynamicResource Brush.FG2}"
+                     TextTrimming="CharacterEllipsis"
+                     Text="{Binding #ThisControl.Title, Mode=OneWay}"/>
+
+          <Button Grid.Column="1"
+                  Classes="icon_button"
+                  Width="22" Height="22"
+                  Margin="0,0,1,0"
+                  Padding="0"
+                  Click="OnHideRequested"
+                  ToolTip.Tip="{DynamicResource Text.Panel.Hide}">
+            <Path Width="8" Height="8" Data="{StaticResource Icons.Close}"/>
+          </Button>
+        </Grid>
+      </Border>
+
+      <ContentControl Grid.Row="1"
+                      Content="{Binding #ThisControl.PanelContent, Mode=OneWay}"/>
+    </Grid>
+  </Border>
+</UserControl>
